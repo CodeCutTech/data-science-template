@@ -35,7 +35,7 @@ You will be prompted to choose your preferred dependency manager:
 ## Learn More
 
 - Book: [Production-Ready Data Science: From Prototyping to Production with Python](https://codecut.ai/production-ready-data-science/?utm_source=github&utm_medium=repository&utm_campaign=data_science_template)
-- Newsletter: get open source tools for data and AI in your inbox twice a week. [Subscribe to CodeCut](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=repository&utm_campaign=data_science_template)
+- Newsletter: [Subscribe to CodeCut](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=repository&utm_campaign=data_science_template) for practical AI and Python tips
 
 ## Other Resources:
 - [Article](https://codecut.ai/how-to-structure-a-data-science-project-for-readability-and-transparency-2/)

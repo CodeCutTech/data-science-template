@@ -32,20 +32,10 @@ You will be prompted to choose your preferred dependency manager:
 - `uv`: Ultra-fast Python package installer and resolver
 - `pip`: Traditional Python package installer
 
-## Book: Production-Ready Data Science
+## Learn More
 
-Want to learn more about building production-ready data science projects? Check out my upcoming book:
-
-[Production Ready Data Science: From Prototyping to Production with Python](https://codecut.ai/production-ready-data/?utm_source=github&utm_medium=repository&utm_campaign=data_science_template)
-
-The book will cover:
-
-- Best practices for structuring data science projects
-- Tools and techniques for reproducible research 
-- Deploying and monitoring machine learning models
-- And much more!
-
-Sign up now to receive the first 3 chapters for free! You'll also be notified when the full book becomes available.
+- Book: [Production-Ready Data Science: From Prototyping to Production with Python](https://codecut.ai/production-ready-data-science/?utm_source=github&utm_medium=repository&utm_campaign=data_science_template)
+- Newsletter: get open source tools for data and AI in your inbox twice a week. [Subscribe to CodeCut](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=repository&utm_campaign=data_science_template)
 
 ## Other Resources:
 - [Article](https://codecut.ai/how-to-structure-a-data-science-project-for-readability-and-transparency-2/)
